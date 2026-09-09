@@ -1,9 +1,9 @@
 {
   "packageName": "fr.doudou.nova",
-  "versionCode": 65,
-  "versionName": "0.16.4",
+  "versionCode": 66,
+  "versionName": "0.16.5",
   "apkUrl": "https://ElxGhosT.github.io/nova-releases/Nova-latest.apk",
-  "sha256": "1d2c54a52729d627b5f987eae216d9b7af187a06a0570f0616b6a8f38f062dba",
+  "sha256": "0bae92f83b74449ef2f46f09a87099adfff094f157a1b7ab89bdb02010462b76",
   "certificateSha256": "3a9424a3874936703820f9f9541d728fd56b5fe33b816918d71066805805fbe2",
   "mandatory": false,
   "pageUrl": "https://ElxGhosT.github.io/nova-releases/",
