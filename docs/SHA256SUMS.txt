@@ -1,2 +1,2 @@
-6b89aeaa159ad655480e73013367dc05e4f850d44e4699a199512ea880407cd1  Nova-latest.apk
-1d27ed526b2db2ac38fffb29a5478a3ee8c3a74e01a4ef1025e2b82c6f5761a5  Nova-Support-latest.apk
+dd56cc5021bc408fdbb8d97eb844cd571d05ab0052e25bb2b716f2c82924cd79  Nova-latest.apk
+10013a00f5a8fcccc7dcc68e25528700c6267e2b68fac47363a7b1b4ec7511f7  Nova-Support-latest.apk
