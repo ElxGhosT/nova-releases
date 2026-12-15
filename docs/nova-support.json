@@ -1,9 +1,9 @@
 {
   "packageName": "fr.doudou.novasupport",
-  "versionCode": 33,
-  "versionName": "0.9.4",
+  "versionCode": 34,
+  "versionName": "0.10.0",
   "apkUrl": "https://ElxGhosT.github.io/nova-releases/Nova-Support-latest.apk",
-  "sha256": "87f41fa903a8d29a7d3ec6553423386e234444c2bd5ae41a583756fcf9f7a7e6",
+  "sha256": "64748f61d1968432a8b316e9c28b47de9092b2ad03380ccd215d2e153fcd1332",
   "certificateSha256": "3a9424a3874936703820f9f9541d728fd56b5fe33b816918d71066805805fbe2",
   "mandatory": false,
   "pageUrl": "https://ElxGhosT.github.io/nova-releases/support/",
